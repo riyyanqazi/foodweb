@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+  <div class="container">
+    <!-- Brand Logo / Name -->
+    <a class="navbar-brand fw-bold text-warning" href="#">Tasty Bites</a>
+
+    <!-- Toggle for Mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">🏠 Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="./product.html">🛍️ Products</a>
+        </li>
+     <li class="nav-item">
+  <a class="nav-link active" href="./order.html">📦 Orders</a>
+</li>
+
+        
+        <li class="nav-item">
+          <a class="nav-link" href="./contact.html">📞 Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- All Products Section -->
+<section id="order-table" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">📦 Your Orders</h2>
+      <p class="text-muted">Track your recent food orders with style!</p>
+    </div>
+
+    <div class="table-responsive shadow-lg rounded-3 overflow-hidden">
+      <table class="table order-table align-middle text-center">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-pink">
+            <td>#1001</td>
+            <td><img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg" width="70" class="rounded shadow-sm img-fluid"></td>
+            <td>Margherita Pizza</td>
+            <td>2</td>
+            <td class="subtotal">$25.98</td>
+          </tr>
+          <tr class="row-blue">
+            <td>#1002</td>
+            <td><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800" width="70" class="rounded shadow-sm img-fluid"></td>
+            <td>Cheese Burger</td>
+            <td>3</td>
+            <td class="subtotal">$29.97</td>
+          </tr>
+          <tr class="row-green">
+            <td>#1003</td>
+            <td><img src="https://t3.ftcdn.net/jpg/01/10/88/00/360_F_110880055_M33EaXgmhibNtdp1EvPKN1SpsOGOQqKd.jpg" width="70" class="rounded shadow-sm img-fluid"></td>
+            <td>Italian Pasta</td>
+            <td>1</td>
+            <td class="subtotal">$14.50</td>
+          </tr>
+          <tr class="row-orange">
+            <td>#1004</td>
+            <td><img src="https://t3.ftcdn.net/jpg/02/93/22/02/360_F_293220207_aSKIua6mTAymZDbIJOSOApeJ7vNoD6Zd.jpg" width="70" class="rounded shadow-sm img-fluid"></td>
+            <td>Fresh Salad</td>
+            <td>2</td>
+            <td class="subtotal">$15.98</td>
+          </tr>
+          <tr class="row-yellow">
+            <td>#1005</td>
+            <td><img src="https://www.shutterstock.com/image-photo/healthy-simple-mexican-tacos-meat-260nw-2466683611.jpg" width="70" class="rounded shadow-sm img-fluid"></td>
+            <td>Mexican Tacos</td>
+            <td>4</td>
+            <td class="subtotal">$34.00</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr class="total-row">
+            <td colspan="4" class="fw-bold text-end">Total</td>
+            <td class="fw-bold">$120.43</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Colorful + Responsive Styles -->
+<style>
+  .order-table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    font-size: 0.95rem;
+  }
+
+  /* Gradient header */
+  .order-table thead {
+    background: linear-gradient(90deg, #ff512f, #dd2476, #ff512f);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .order-table th {
+    padding: 14px;
+  }
+
+  /* Vibrant rows */
+  .row-pink   { background-color: #f8d7da; }
+  .row-blue   { background-color: #d1ecf1; }
+  .row-green  { background-color: #d4edda; }
+  .row-orange { background-color: #ffe5b4; }
+  .row-yellow { background-color: #fff3cd; }
+
+  /* Hover: black background with white text */
+  .order-table tbody tr {
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .order-table tbody tr:hover {
+    background-color: #000 !important;
+    color: #fff !important;
+    transform: scale(1.01);
+  }
+  .order-table tbody tr:hover .subtotal {
+    color: #ffc107 !important; /* highlight price on hover */
+  }
+
+  /* Images */
+  .order-table img {
+    max-width: 60px;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  /* Subtotal */
+  .subtotal {
+    font-weight: bold;
+    color: #e63946;
+  }
+
+  /* Total row */
+  .total-row {
+    background: linear-gradient(90deg, #43cea2, #185a9d);
+    color: #fff;
+    font-size: 1rem;
+  }
+
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    .order-table th, .order-table td {
+      font-size: 0.85rem;
+      padding: 8px;
+    }
+    .order-table img {
+      max-width: 45px;
+    }
+  }
+</style>
+
+<!-- Custom Styles -->
+<style>
+  .navbar-nav .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+  }
+  .navbar-nav .nav-link:hover {
+    color: #ffc107 !important;
+    transform: translateY(-2px);
+  }
+  .navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  }
+</style>
+
+  <!-- Order Page -->
+
+
+
+<!-- Custom Styles -->
+<style>
+  #orders .card {
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  #orders .table img {
+    border: 2px solid #f1f1f1;
+  }
+
+  #orders .table-hover tbody tr:hover {
+    background-color: #fff9e6;
+    transition: 0.3s;
+  }
+</style>
+
+
+<style>
+  footer .footer-link {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  footer .footer-link:hover {
+    color: #ffc107;
+  }
+  footer .bi {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  footer .bi:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+  }
+</style>
+<footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <!-- Brand / About -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold text-warning">Tasty Bites</h4>
+        <p class="text-muted">Delicious food delivered fresh to your doorstep. Taste happiness in every bite.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-warning">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="./index.html" class="footer-link">Home</a></li>
+          <li><a href="./product.html" class="footer-link">Products</a></li>
+          <li><a href="./order.html" class="footer-link">Orders</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info + Social Icons -->
+      <div class="col-md-4 mb-4">
+<h5 class="fw-bold text-warning">Contact Us</h5>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-telephone-fill"></i></span>
+  +92 368 096201
+</p>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-envelope-fill"></i></span>
+  info@Tastybite.com
+</p>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-geo-alt-fill"></i></span>
+  Latifabad no: 10
+</p>
+
+<style>
+  .contact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-size: 1rem;
+  }
+</style>
+
+
+        <!-- Social Icons -->
+        <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-3 social-icons">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center border-top border-secondary pt-3 mt-3">
+      <p class="mb-0 text-muted">© 2025 Tasty Bites. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<style>
+  footer .footer-link {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  footer .footer-link:hover {
+    color: #ffc107;
+  }
+
+  /* Social icons hover */
+  footer .social-icons a {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  footer .social-icons a:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+  }
+</style>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+          crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

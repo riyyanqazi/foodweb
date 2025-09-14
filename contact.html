@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  </head>
+  <body>
+    
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+  <div class="container">
+  
+    <a class="navbar-brand fw-bold text-warning" href="#">Tasty Bites</a>
+
+   
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="./index.html">🏠 Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./product.html">🛍️ Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./order.html">📦 Orders</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link active href="#contact">📞 Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<style>
+  .navbar-nav .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+  }
+  .navbar-nav .nav-link:hover {
+    color: #ffc107 !important;
+    transform: translateY(-2px);
+  }
+  .navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  }
+</style>
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold text-dark">📞 Contact Us</h2>
+      <p class="text-muted">We’d love to hear from you! Reach out with any questions or feedback.</p>
+    </div>
+
+    <div class="row g-5">
+      <!-- Contact Form -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="card shadow-lg border-0 rounded-3">
+          <div class="card-body p-4">
+            <h5 class="fw-bold mb-4">Send us a message</h5>
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Type your message..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning w-100 fw-bold">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map + Contact Info -->
+      <div class="col-lg-6" data-aos="fade-left">
+        <!-- Google Map -->
+        <div class="mb-4 shadow rounded overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019395029163!2d-122.4194155846816!3d37.77492927975995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c8a59c7f7%3A0x4a71e0ec9d3c0db7!2sSan%20Francisco%20CA!5e0!3m2!1sen!2sus!4v1675474834975!5m2!1sen!2sus"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+        <!-- Contact Info -->
+     
+</section>
+<!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <!-- Brand / About -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold text-warning">Tasty Bites</h4>
+        <p class="text-muted">Delicious food delivered fresh to your doorstep. Taste happiness in every bite.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-warning">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="./index.html" class="footer-link">Home</a></li>
+          <li><a href="./product.html" class="footer-link">Products</a></li>
+          <li><a href="./order.html" class="footer-link">Orders</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info + Social Icons -->
+      <div class="col-md-4 mb-4">
+<h5 class="fw-bold text-warning">Contact Us</h5>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-telephone-fill"></i></span>
+  +92 368 096201
+</p>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-envelope-fill"></i></span>
+  info@Tastybite.com
+</p>
+<p class="mb-2">
+  <span class="contact-icon bg-warning text-dark"><i class="bi bi-geo-alt-fill"></i></span>
+  Latifabad no: 10
+</p>
+
+<style>
+  .contact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-size: 1rem;
+  }
+</style>
+
+
+        <!-- Social Icons -->
+        <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-3 social-icons">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center border-top border-secondary pt-3 mt-3">
+      <p class="mb-0 text-muted">© 2025 Tasty Bites. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<style>
+  footer .footer-link {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  footer .footer-link:hover {
+    color: #ffc107;
+  }
+
+  /* Social icons hover */
+  footer .social-icons a {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  footer .social-icons a:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+  }
+</style>
+
+<!-- Bootstrap Icons -->
+
+<!-- Custom Styles -->
+<style>
+  #contact .card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  #contact .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+</style>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+...
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+          crossorigin="anonymous"></script>
+</body>
+</html>
+
+  </body>
+</html> 
